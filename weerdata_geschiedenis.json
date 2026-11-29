@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1795349283,
-        "time": "22-11-2026 13:08:03",
-        "temp": 7.4,
-        "gtemp": 5.8,
-        "samenv": "Zwaar bewolkt",
-        "lv": 80,
-        "windr": "ONO",
-        "windrgr": 65.1,
-        "windms": 2.41,
-        "windbft": 2,
-        "windknp": 4.7,
-        "windkmh": 8.7,
-        "luchtd": 1013.04,
-        "ldmmhg": 760,
-        "dauwp": 4.2,
-        "zicht": 25100,
-        "gr": 276,
-        "verw": "Eerst plaatselijk mist, in het noorden een bui, verder zonnig en droog.",
-        "sup": "08:09",
-        "sunder": "16:41",
-        "image": "bewolkt",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-11-22T12:10:31.286555"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1795377482,
         "time": "22-11-2026 20:58:02",
         "temp": 2.4,
@@ -754,5 +718,41 @@
       }
     ],
     "opgehaald_op": "2026-11-29T11:15:40.832640"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1795981082,
+        "time": "29-11-2026 20:38:02",
+        "temp": 3.8,
+        "gtemp": 1.6,
+        "samenv": "Mist",
+        "lv": 99,
+        "windr": "ZZW",
+        "windrgr": 197.7,
+        "windms": 2.37,
+        "windbft": 2,
+        "windknp": 4.6,
+        "windkmh": 8.5,
+        "luchtd": 1024.24,
+        "ldmmhg": 768,
+        "dauwp": 3.7,
+        "zicht": 166,
+        "gr": 0,
+        "verw": "Op veel plaatsen mist.",
+        "sup": "08:20",
+        "sunder": "16:34",
+        "image": "nachtmist",
+        "alarm": 0,
+        "lkop": "Maandag kans op dichte mist",
+        "ltekst": "Maandag is er vooral in de nacht en ochtend kans op dichte mist. De mist lost overdag slechts langzaam op. Op vrijdag en zaterdag is er vooral in de nacht en ochtend dichte mist mogelijk. In het westen komt mist voor, plaatselijk is de mist dicht met een zicht van minder dan 200 m.",
+        "wrschklr": "groen",
+        "wrsch_g": "30-11-2026 00:00",
+        "wrsch_gts": 1795993200,
+        "wrsch_gc": "geel"
+      }
+    ],
+    "opgehaald_op": "2026-11-29T19:44:42.188533"
   }
 ]
