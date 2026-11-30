@@ -3,78 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1795377482,
-        "time": "22-11-2026 20:58:02",
-        "temp": 2.4,
-        "gtemp": -0.5,
-        "samenv": "Mist",
-        "lv": 86,
-        "windr": "ONO",
-        "windrgr": 52.9,
-        "windms": 2.88,
-        "windbft": 2,
-        "windknp": 5.6,
-        "windkmh": 10.4,
-        "luchtd": 1018.15,
-        "ldmmhg": 764,
-        "dauwp": 0.1,
-        "zicht": 46100,
-        "gr": 0,
-        "verw": "Zonnig en droog, in het zuidoosten mist.",
-        "sup": "08:09",
-        "sunder": "16:41",
-        "image": "nachtmist",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-11-22T20:06:46.689343"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
-        "timestamp": 1795396681,
-        "time": "23-11-2026 02:18:01",
-        "temp": -3.2,
-        "gtemp": -5.7,
-        "samenv": "Onbewolkt",
-        "lv": 98,
-        "windr": "NO",
-        "windrgr": 32.9,
-        "windms": 1.65,
-        "windbft": 2,
-        "windknp": 3.2,
-        "windkmh": 5.9,
-        "luchtd": 1021.34,
-        "ldmmhg": 766,
-        "dauwp": -3.7,
-        "zicht": 14100,
-        "gr": 0,
-        "verw": "Overdag vrij zonnig en droog, in het zuidoosten eerst mist.",
-        "sup": "08:11",
-        "sunder": "16:40",
-        "image": "zonnig",
-        "alarm": 0,
-        "lkop": "Dichte mist in Limburg",
-        "ltekst": "In Limburg komt plaatselijk dichte mist voor.",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-11-23T01:19:51.709689"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1795427882,
         "time": "23-11-2026 10:58:02",
         "temp": 3.6,
@@ -754,5 +682,41 @@
       }
     ],
     "opgehaald_op": "2026-11-29T19:44:42.188533"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796002682,
+        "time": "30-11-2026 02:38:02",
+        "temp": 3.2,
+        "gtemp": 0,
+        "samenv": "Mist",
+        "lv": 99,
+        "windr": "ZZO",
+        "windrgr": 180.8,
+        "windms": 3.38,
+        "windbft": 2,
+        "windknp": 6.6,
+        "windkmh": 12.2,
+        "luchtd": 1026.34,
+        "ldmmhg": 770,
+        "dauwp": 2.8,
+        "zicht": 274,
+        "gr": 0,
+        "verw": "Op veel plaatsen mist.",
+        "sup": "08:21",
+        "sunder": "16:33",
+        "image": "nachtmist",
+        "alarm": 1,
+        "lkop": "Vrijdag en zaterdag mogelijk dicht mist",
+        "ltekst": "Op vrijdag en zaterdag is er vooral in de nacht en ochtend dichte mist mogelijk. Met uitzondering van het zuidoosten komt mist voor. Plaatselijk is er sprake van dichte mist. De dichte mist zal in de loop van de ochtend van het zuiden uit geleidelijk verdwijnen.",
+        "wrschklr": "geel",
+        "wrsch_g": "29-11-2026 19:00",
+        "wrsch_gts": 1795975200,
+        "wrsch_gc": "geel"
+      }
+    ],
+    "opgehaald_op": "2026-11-30T01:47:08.885056"
   }
 ]
