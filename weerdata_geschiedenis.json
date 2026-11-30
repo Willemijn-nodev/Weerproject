@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1795471082,
-        "time": "23-11-2026 22:58:02",
-        "temp": -2.6,
-        "gtemp": -2.6,
-        "samenv": "Licht bewolkt",
-        "lv": 98,
-        "windr": "ZW",
-        "windrgr": 207.2,
-        "windms": 1.01,
-        "windbft": 1,
-        "windknp": 2,
-        "windkmh": 3.6,
-        "luchtd": 1027.05,
-        "ldmmhg": 770,
-        "dauwp": -3,
-        "zicht": 11200,
-        "gr": 0,
-        "verw": "In het zuidoosten mist en in het noorden een bui.",
-        "sup": "08:11",
-        "sunder": "16:40",
-        "image": "wolkennacht",
-        "alarm": 0,
-        "lkop": "Dichte mist in het zuidoosten",
-        "ltekst": "In het zuidoosten van het land komt plaatselijk dichte mist voor. De mist kan zich de komende uren verder uitbreiden. In het zuidoosten is er kans op dichte mist.",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-11-23T21:59:45.993953"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1795498682,
         "time": "24-11-2026 06:38:02",
         "temp": -4,
@@ -718,5 +682,41 @@
       }
     ],
     "opgehaald_op": "2026-11-30T10:50:03.400553"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796082481,
+        "time": "01-12-2026 00:48:01",
+        "temp": 4.6,
+        "gtemp": 0.9,
+        "samenv": "Licht bewolkt",
+        "lv": 92,
+        "windr": "ZZO",
+        "windrgr": 183.8,
+        "windms": 4.92,
+        "windbft": 3,
+        "windknp": 9.6,
+        "windkmh": 17.7,
+        "luchtd": 1025.74,
+        "ldmmhg": 769,
+        "dauwp": 3.6,
+        "zicht": 35100,
+        "gr": 0,
+        "verw": "Vrijwel overal droog. Morgen in het zuidoosten zon, elders bewolkt",
+        "sup": "08:23",
+        "sunder": "16:33",
+        "image": "wolkennacht",
+        "alarm": 0,
+        "lkop": "Vrijdag en zaterdag mogelijk dicht mist",
+        "ltekst": "Op vrijdag en zaterdag is er vooral in de nacht en ochtend dichte mist mogelijk.",
+        "wrschklr": "groen",
+        "wrsch_g": "04-12-2026 01:00",
+        "wrsch_gts": 1796342400,
+        "wrsch_gc": "geel"
+      }
+    ],
+    "opgehaald_op": "2026-11-30T23:53:43.339099"
   }
 ]
