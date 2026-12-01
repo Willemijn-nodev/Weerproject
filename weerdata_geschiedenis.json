@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1795498682,
-        "time": "24-11-2026 06:38:02",
-        "temp": -4,
-        "gtemp": -6.6,
-        "samenv": "Licht bewolkt",
-        "lv": 94,
-        "windr": "ZZO",
-        "windrgr": 151.1,
-        "windms": 1.67,
-        "windbft": 2,
-        "windknp": 3.2,
-        "windkmh": 6,
-        "luchtd": 1025.95,
-        "ldmmhg": 770,
-        "dauwp": -4.8,
-        "zicht": 11100,
-        "gr": 0,
-        "verw": "In het zuidoosten mist en in het noorden een bui.",
-        "sup": "08:12",
-        "sunder": "16:39",
-        "image": "wolkennacht",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-11-24T05:45:25.692777"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1795538282,
         "time": "24-11-2026 17:38:02",
         "temp": 1.4,
@@ -718,5 +682,41 @@
       }
     ],
     "opgehaald_op": "2026-11-30T23:53:43.339099"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796129282,
+        "time": "01-12-2026 13:48:02",
+        "temp": 7.1,
+        "gtemp": 3.7,
+        "samenv": "Zwaar bewolkt",
+        "lv": 66,
+        "windr": "ZZO",
+        "windrgr": 181.9,
+        "windms": 5.54,
+        "windbft": 4,
+        "windknp": 10.8,
+        "windkmh": 19.9,
+        "luchtd": 1023.64,
+        "ldmmhg": 768,
+        "dauwp": 1.2,
+        "zicht": 45100,
+        "gr": 132,
+        "verw": "Af en toe zon en vanavond van het westen uit regen.",
+        "sup": "08:23",
+        "sunder": "16:33",
+        "image": "bewolkt",
+        "alarm": 0,
+        "lkop": "Kans op dichte mist",
+        "ltekst": "In het hele land kans op dichte mist Op vrijdag en zaterdag is er vooral in de nacht en ochtend dichte mist mogelijk.",
+        "wrschklr": "groen",
+        "wrsch_g": "05-12-2026 01:00",
+        "wrsch_gts": 1796428800,
+        "wrsch_gc": "geel"
+      }
+    ],
+    "opgehaald_op": "2026-12-01T12:50:32.496995"
   }
 ]
