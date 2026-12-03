@@ -3,114 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1795637882,
-        "time": "25-11-2026 21:18:02",
-        "temp": -0.7,
-        "gtemp": -6.3,
-        "samenv": "Licht bewolkt",
-        "lv": 82,
-        "windr": "O",
-        "windrgr": 74.4,
-        "windms": 5.83,
-        "windbft": 4,
-        "windknp": 11.3,
-        "windkmh": 21,
-        "luchtd": 1018.85,
-        "ldmmhg": 764,
-        "dauwp": -3.3,
-        "zicht": 45200,
-        "gr": 0,
-        "verw": "Koud, droog en morgen overdag op veel plaatsen zon.",
-        "sup": "08:14",
-        "sunder": "16:38",
-        "image": "wolkennacht",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-11-25T20:22:58.504852"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
-        "timestamp": 1795663082,
-        "time": "26-11-2026 04:18:02",
-        "temp": -1.1,
-        "gtemp": -5.8,
-        "samenv": "Zwaar bewolkt",
-        "lv": 79,
-        "windr": "O",
-        "windrgr": 81.1,
-        "windms": 4.18,
-        "windbft": 3,
-        "windknp": 8.1,
-        "windkmh": 15,
-        "luchtd": 1019.55,
-        "ldmmhg": 765,
-        "dauwp": -4.3,
-        "zicht": 42600,
-        "gr": 0,
-        "verw": "Koud, droog en overdag op veel plaatsen zon.",
-        "sup": "08:15",
-        "sunder": "16:37",
-        "image": "wolkennacht",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-11-26T03:21:40.946466"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
-        "timestamp": 1795699082,
-        "time": "26-11-2026 14:18:02",
-        "temp": 0.9,
-        "gtemp": -3.9,
-        "samenv": "Zwaar bewolkt",
-        "lv": 69,
-        "windr": "O",
-        "windrgr": 93,
-        "windms": 5.13,
-        "windbft": 3,
-        "windknp": 10,
-        "windkmh": 18.5,
-        "luchtd": 1021.15,
-        "ldmmhg": 766,
-        "dauwp": -4.3,
-        "zicht": 20400,
-        "gr": 147,
-        "verw": "Koud, droog en op veel plaatsen zon.",
-        "sup": "08:15",
-        "sunder": "16:37",
-        "image": "bewolkt",
-        "alarm": 0,
-        "lkop": "Plaatselijk kans op dichte mist",
-        "ltekst": "In het westen van het land is er zondagavond en in de nacht naar maandag plaatselijk kans op dichte mist, overdag lost de mist langzaam op.",
-        "wrschklr": "groen",
-        "wrsch_g": "30-11-2026 00:00",
-        "wrsch_gts": 1795993200,
-        "wrsch_gc": "geel"
-      }
-    ],
-    "opgehaald_op": "2026-11-26T13:25:05.284754"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1795732683,
         "time": "26-11-2026 23:38:03",
         "temp": -3.6,
@@ -646,5 +538,41 @@
       }
     ],
     "opgehaald_op": "2026-12-02T11:33:49.062505"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796306282,
+        "time": "03-12-2026 14:58:02",
+        "temp": 8.3,
+        "gtemp": 7,
+        "samenv": "Zwaar bewolkt",
+        "lv": 99,
+        "windr": "O",
+        "windrgr": 97.6,
+        "windms": 2.18,
+        "windbft": 2,
+        "windknp": 4.2,
+        "windkmh": 7.8,
+        "luchtd": 1036.04,
+        "ldmmhg": 777,
+        "dauwp": 8.2,
+        "zicht": 2060,
+        "gr": 16,
+        "verw": "Veel bewolking en af en toe (mot)regen, kans op mist.",
+        "sup": "08:26",
+        "sunder": "16:32",
+        "image": "bewolkt",
+        "alarm": 0,
+        "lkop": "Zondag in de nacht en ochtend kans op plaatselijk dichte mist",
+        "ltekst": "Zondag is er in de nacht en ochtend in het hele land kans op plaatselijk dichte mist. Donderdagavond tot en met vrijdagochtend is er in het noorden dichte mist mogelijk. Maandag is er in het nacht en ochtend kans op dichte mist in het noorden van het land.",
+        "wrschklr": "groen",
+        "wrsch_g": "05-12-2026 22:00",
+        "wrsch_gts": 1796504400,
+        "wrsch_gc": "geel"
+      }
+    ],
+    "opgehaald_op": "2026-12-03T14:07:16.557504"
   }
 ]
