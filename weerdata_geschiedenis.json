@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1795920481,
-        "time": "29-11-2026 03:48:01",
-        "temp": 1.9,
-        "gtemp": -2.1,
-        "samenv": "Zwaar bewolkt",
-        "lv": 76,
-        "windr": "ZZO",
-        "windrgr": 150.4,
-        "windms": 4.14,
-        "windbft": 3,
-        "windknp": 8,
-        "windkmh": 14.9,
-        "luchtd": 1022.14,
-        "ldmmhg": 767,
-        "dauwp": -1.8,
-        "zicht": 15700,
-        "gr": 0,
-        "verw": "Kil en regenachtig, maandag op veel plaatsen mist.",
-        "sup": "08:20",
-        "sunder": "16:34",
-        "image": "wolkennacht",
-        "alarm": 0,
-        "lkop": "Maandag kans op dichte mist",
-        "ltekst": "Maandag is er vooral in de nacht en ochtend kans op dichte mist. De mist lost overdag slechts langzaam op.",
-        "wrschklr": "groen",
-        "wrsch_g": "30-11-2026 00:00",
-        "wrsch_gts": 1795993200,
-        "wrsch_gc": "geel"
-      }
-    ],
-    "opgehaald_op": "2026-11-29T02:50:14.245647"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1795950482,
         "time": "29-11-2026 12:08:02",
         "temp": 2.2,
@@ -538,5 +502,41 @@
       }
     ],
     "opgehaald_op": "2026-12-05T23:39:28.768381"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796531882,
+        "time": "06-12-2026 05:38:02",
+        "temp": 4.9,
+        "gtemp": 4.9,
+        "samenv": "Zwaar bewolkt",
+        "lv": 93,
+        "windr": "O",
+        "windrgr": 81,
+        "windms": 0.3,
+        "windbft": 1,
+        "windknp": 0.6,
+        "windkmh": 1.1,
+        "luchtd": 1039.55,
+        "ldmmhg": 780,
+        "dauwp": 3.9,
+        "zicht": 14500,
+        "gr": 0,
+        "verw": "Bewolkt. Vanavond van het noorden uit mist",
+        "sup": "08:29",
+        "sunder": "16:30",
+        "image": "wolkennacht",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-06T04:43:42.567552"
   }
 ]
