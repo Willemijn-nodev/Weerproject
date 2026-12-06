@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1795950482,
-        "time": "29-11-2026 12:08:02",
-        "temp": 2.2,
-        "gtemp": -1.4,
-        "samenv": "Lichte regen",
-        "lv": 93,
-        "windr": "ZZO",
-        "windrgr": 166.1,
-        "windms": 3.67,
-        "windbft": 3,
-        "windknp": 7.1,
-        "windkmh": 13.2,
-        "luchtd": 1021.44,
-        "ldmmhg": 766,
-        "dauwp": 1.1,
-        "zicht": 2940,
-        "gr": 54,
-        "verw": "Kil en regenachtig, maandag op veel plaatsen mist.",
-        "sup": "08:20",
-        "sunder": "16:34",
-        "image": "regen",
-        "alarm": 0,
-        "lkop": "Maandag kans op dichte mist",
-        "ltekst": "Maandag is er vooral in de nacht en ochtend kans op dichte mist. De mist lost overdag slechts langzaam op. Op vrijdag en zaterdag is er vooral in de nacht en ochtend dichte mist mogelijk.",
-        "wrschklr": "groen",
-        "wrsch_g": "30-11-2026 00:00",
-        "wrsch_gts": 1795993200,
-        "wrsch_gc": "geel"
-      }
-    ],
-    "opgehaald_op": "2026-11-29T11:15:40.832640"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1795981082,
         "time": "29-11-2026 20:38:02",
         "temp": 3.8,
@@ -538,5 +502,41 @@
       }
     ],
     "opgehaald_op": "2026-12-06T04:43:42.567552"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796565481,
+        "time": "06-12-2026 14:58:01",
+        "temp": 6.8,
+        "gtemp": 6.8,
+        "samenv": "Licht bewolkt",
+        "lv": 89,
+        "windr": "NNW",
+        "windrgr": 322.4,
+        "windms": 0.76,
+        "windbft": 1,
+        "windknp": 1.5,
+        "windkmh": 2.7,
+        "luchtd": 1040.95,
+        "ldmmhg": 781,
+        "dauwp": 5.1,
+        "zicht": 19600,
+        "gr": 34,
+        "verw": "Bewolkt. Vanavond van het noorden uit mist",
+        "sup": "08:29",
+        "sunder": "16:30",
+        "image": "lichtbewolkt",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-06T14:08:47.528040"
   }
 ]
