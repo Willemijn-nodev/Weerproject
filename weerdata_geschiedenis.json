@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1796002682,
-        "time": "30-11-2026 02:38:02",
-        "temp": 3.2,
-        "gtemp": 0,
-        "samenv": "Mist",
-        "lv": 99,
-        "windr": "ZZO",
-        "windrgr": 180.8,
-        "windms": 3.38,
-        "windbft": 2,
-        "windknp": 6.6,
-        "windkmh": 12.2,
-        "luchtd": 1026.34,
-        "ldmmhg": 770,
-        "dauwp": 2.8,
-        "zicht": 274,
-        "gr": 0,
-        "verw": "Op veel plaatsen mist.",
-        "sup": "08:21",
-        "sunder": "16:33",
-        "image": "nachtmist",
-        "alarm": 1,
-        "lkop": "Vrijdag en zaterdag mogelijk dicht mist",
-        "ltekst": "Op vrijdag en zaterdag is er vooral in de nacht en ochtend dichte mist mogelijk. Met uitzondering van het zuidoosten komt mist voor. Plaatselijk is er sprake van dichte mist. De dichte mist zal in de loop van de ochtend van het zuiden uit geleidelijk verdwijnen.",
-        "wrschklr": "geel",
-        "wrsch_g": "29-11-2026 19:00",
-        "wrsch_gts": 1795975200,
-        "wrsch_gc": "geel"
-      }
-    ],
-    "opgehaald_op": "2026-11-30T01:47:08.885056"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1796035684,
         "time": "30-11-2026 11:48:04",
         "temp": 5.4,
@@ -538,5 +502,41 @@
       }
     ],
     "opgehaald_op": "2026-12-06T22:14:37.534006"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796615883,
+        "time": "07-12-2026 04:58:03",
+        "temp": 6.2,
+        "gtemp": 5.4,
+        "samenv": "Lichte regen",
+        "lv": 99,
+        "windr": "ZZO",
+        "windrgr": 156.3,
+        "windms": 1.4,
+        "windbft": 1,
+        "windknp": 2.7,
+        "windkmh": 5,
+        "luchtd": 1041.05,
+        "ldmmhg": 781,
+        "dauwp": 6.1,
+        "zicht": 131,
+        "gr": 0,
+        "verw": "Bewolkt. In de noordelijke helft mist",
+        "sup": "08:31",
+        "sunder": "16:30",
+        "image": "regen",
+        "alarm": 1,
+        "lkop": "Tot en met vanochtend in de noordelijke helft plaatselijk dichte mist",
+        "ltekst": "In de noordelijke helft van het land komt plaatselijk af en toe dichte mist voor. In de tweede helft van de ochtend loopt het zicht weer op, al kan met name in het noorden de mist plaatselijk hardnekkig zijn.",
+        "wrschklr": "geel",
+        "wrsch_g": "06-12-2026 23:00",
+        "wrsch_gts": 1796594400,
+        "wrsch_gc": "geel"
+      }
+    ],
+    "opgehaald_op": "2026-12-07T03:59:27.299331"
   }
 ]
