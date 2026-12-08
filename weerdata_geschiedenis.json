@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1796129282,
-        "time": "01-12-2026 13:48:02",
-        "temp": 7.1,
-        "gtemp": 3.7,
-        "samenv": "Zwaar bewolkt",
-        "lv": 66,
-        "windr": "ZZO",
-        "windrgr": 181.9,
-        "windms": 5.54,
-        "windbft": 4,
-        "windknp": 10.8,
-        "windkmh": 19.9,
-        "luchtd": 1023.64,
-        "ldmmhg": 768,
-        "dauwp": 1.2,
-        "zicht": 45100,
-        "gr": 132,
-        "verw": "Af en toe zon en vanavond van het westen uit regen.",
-        "sup": "08:23",
-        "sunder": "16:33",
-        "image": "bewolkt",
-        "alarm": 0,
-        "lkop": "Kans op dichte mist",
-        "ltekst": "In het hele land kans op dichte mist Op vrijdag en zaterdag is er vooral in de nacht en ochtend dichte mist mogelijk.",
-        "wrschklr": "groen",
-        "wrsch_g": "05-12-2026 01:00",
-        "wrsch_gts": 1796428800,
-        "wrsch_gc": "geel"
-      }
-    ],
-    "opgehaald_op": "2026-12-01T12:50:32.496995"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1796210882,
         "time": "02-12-2026 12:28:02",
         "temp": 8.4,
@@ -538,5 +502,41 @@
       }
     ],
     "opgehaald_op": "2026-12-08T03:58:47.703636"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796741882,
+        "time": "08-12-2026 15:58:02",
+        "temp": 3.6,
+        "gtemp": 0.4,
+        "samenv": "Licht bewolkt",
+        "lv": 99,
+        "windr": "ZW",
+        "windrgr": 217.3,
+        "windms": 3.58,
+        "windbft": 3,
+        "windknp": 7,
+        "windkmh": 12.9,
+        "luchtd": 1031.75,
+        "ldmmhg": 774,
+        "dauwp": 3.5,
+        "zicht": 1800,
+        "gr": 14,
+        "verw": "In het noorden en oosten (mot)regen. Morgen zacht, enkele buien en soms zon",
+        "sup": "08:32",
+        "sunder": "16:29",
+        "image": "lichtbewolkt",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-08T15:07:40.566836"
   }
 ]
