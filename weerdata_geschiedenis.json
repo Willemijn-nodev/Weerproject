@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1796210882,
-        "time": "02-12-2026 12:28:02",
-        "temp": 8.4,
-        "gtemp": 5.5,
-        "samenv": "Motregen of motsneeuw",
-        "lv": 84,
-        "windr": "ZZO",
-        "windrgr": 185,
-        "windms": 5.07,
-        "windbft": 3,
-        "windknp": 9.9,
-        "windkmh": 18.3,
-        "luchtd": 1025.04,
-        "ldmmhg": 769,
-        "dauwp": 5.8,
-        "zicht": 36400,
-        "gr": 148,
-        "verw": "Overwegend bewolkt en droog. Vanavond regen in het noordwesten",
-        "sup": "08:24",
-        "sunder": "16:32",
-        "image": "sneeuw",
-        "alarm": 0,
-        "lkop": "Zondag in de nacht en ochtend kans op plaatselijk dichte mist",
-        "ltekst": "Zondag is er in de nacht en ochtend in het hele land kans op plaatselijk dichte mist. Donderdagavond tot en met vrijdagochtend is er in het noorden dichte mist mogelijk. Maandag is er in het nacht en ochtend kans op dichte mist in het noorden van het land.",
-        "wrschklr": "groen",
-        "wrsch_g": "05-12-2026 22:00",
-        "wrsch_gts": 1796504400,
-        "wrsch_gc": "geel"
-      }
-    ],
-    "opgehaald_op": "2026-12-02T11:33:49.062505"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1796306282,
         "time": "03-12-2026 14:58:02",
         "temp": 8.3,
@@ -574,5 +538,41 @@
       }
     ],
     "opgehaald_op": "2026-12-09T01:18:18.101369"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796824682,
+        "time": "09-12-2026 14:58:02",
+        "temp": 10.7,
+        "gtemp": 8.2,
+        "samenv": "Zwaar bewolkt",
+        "lv": 92,
+        "windr": "NW",
+        "windrgr": 308.9,
+        "windms": 3.89,
+        "windbft": 3,
+        "windknp": 7.6,
+        "windkmh": 14,
+        "luchtd": 1018.13,
+        "ldmmhg": 764,
+        "dauwp": 9.4,
+        "zicht": 26000,
+        "gr": 85,
+        "verw": "Wisselvallig met af en toe regen.",
+        "sup": "08:33",
+        "sunder": "16:29",
+        "image": "bewolkt",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-09T14:00:51.229392"
   }
 ]
