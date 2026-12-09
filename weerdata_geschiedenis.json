@@ -538,5 +538,41 @@
       }
     ],
     "opgehaald_op": "2026-12-08T15:07:40.566836"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796778481,
+        "time": "09-12-2026 02:08:01",
+        "temp": 4.7,
+        "gtemp": 1.4,
+        "samenv": "Lichte regen",
+        "lv": 99,
+        "windr": "ZW",
+        "windrgr": 213.1,
+        "windms": 4.1,
+        "windbft": 3,
+        "windknp": 8,
+        "windkmh": 14.8,
+        "luchtd": 1025.34,
+        "ldmmhg": 769,
+        "dauwp": 4.6,
+        "zicht": 2530,
+        "gr": 0,
+        "verw": "Af en toe (mot)regen. Overdag soms wat zon ook enkele buien en zacht",
+        "sup": "08:33",
+        "sunder": "16:29",
+        "image": "regen",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-09T01:18:18.101369"
   }
 ]
