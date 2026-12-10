@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1796306282,
-        "time": "03-12-2026 14:58:02",
-        "temp": 8.3,
-        "gtemp": 7,
-        "samenv": "Zwaar bewolkt",
-        "lv": 99,
-        "windr": "O",
-        "windrgr": 97.6,
-        "windms": 2.18,
-        "windbft": 2,
-        "windknp": 4.2,
-        "windkmh": 7.8,
-        "luchtd": 1036.04,
-        "ldmmhg": 777,
-        "dauwp": 8.2,
-        "zicht": 2060,
-        "gr": 16,
-        "verw": "Veel bewolking en af en toe (mot)regen, kans op mist.",
-        "sup": "08:26",
-        "sunder": "16:32",
-        "image": "bewolkt",
-        "alarm": 0,
-        "lkop": "Zondag in de nacht en ochtend kans op plaatselijk dichte mist",
-        "ltekst": "Zondag is er in de nacht en ochtend in het hele land kans op plaatselijk dichte mist. Donderdagavond tot en met vrijdagochtend is er in het noorden dichte mist mogelijk. Maandag is er in het nacht en ochtend kans op dichte mist in het noorden van het land.",
-        "wrschklr": "groen",
-        "wrsch_g": "05-12-2026 22:00",
-        "wrsch_gts": 1796504400,
-        "wrsch_gc": "geel"
-      }
-    ],
-    "opgehaald_op": "2026-12-03T14:07:16.557504"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1796373482,
         "time": "04-12-2026 09:38:02",
         "temp": 7.5,
@@ -610,5 +574,41 @@
       }
     ],
     "opgehaald_op": "2026-12-10T04:52:54.919968"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1796934482,
+        "time": "10-12-2026 21:28:02",
+        "temp": 7.8,
+        "gtemp": 5.1,
+        "samenv": "Zwaar bewolkt",
+        "lv": 89,
+        "windr": "NNW",
+        "windrgr": 323,
+        "windms": 4.35,
+        "windbft": 3,
+        "windknp": 8.5,
+        "windkmh": 15.7,
+        "luchtd": 1004.63,
+        "ldmmhg": 754,
+        "dauwp": 6.1,
+        "zicht": 38600,
+        "gr": 0,
+        "verw": "Wisselvallig.",
+        "sup": "08:34",
+        "sunder": "16:29",
+        "image": "wolkennacht",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-10T20:34:24.937400"
   }
 ]
