@@ -3,78 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1796565481,
-        "time": "06-12-2026 14:58:01",
-        "temp": 6.8,
-        "gtemp": 6.8,
-        "samenv": "Licht bewolkt",
-        "lv": 89,
-        "windr": "NNW",
-        "windrgr": 322.4,
-        "windms": 0.76,
-        "windbft": 1,
-        "windknp": 1.5,
-        "windkmh": 2.7,
-        "luchtd": 1040.95,
-        "ldmmhg": 781,
-        "dauwp": 5.1,
-        "zicht": 19600,
-        "gr": 34,
-        "verw": "Bewolkt. Vanavond van het noorden uit mist",
-        "sup": "08:29",
-        "sunder": "16:30",
-        "image": "lichtbewolkt",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-12-06T14:08:47.528040"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
-        "timestamp": 1796594881,
-        "time": "06-12-2026 23:08:01",
-        "temp": 6.6,
-        "gtemp": 6.6,
-        "samenv": "Zwaar bewolkt",
-        "lv": 96,
-        "windr": "NNO",
-        "windrgr": 13.7,
-        "windms": 0.57,
-        "windbft": 1,
-        "windknp": 1.1,
-        "windkmh": 2.1,
-        "luchtd": 1041.45,
-        "ldmmhg": 781,
-        "dauwp": 5.4,
-        "zicht": 9370,
-        "gr": 0,
-        "verw": "Bewolkt. Vooral in het noorden mist.",
-        "sup": "08:29",
-        "sunder": "16:30",
-        "image": "wolkennacht",
-        "alarm": 0,
-        "lkop": "Vanavond tot en met morgenochtend dichte mist in de noordelijke helft",
-        "ltekst": "Vanavond ontstaat er van het noordoosten uit dichte mist. Deze dichte mist breidt zich in de nacht mogelijk uit over het noordwesten en midden van het land. In de tweede helft van de ochtend loopt het zicht weer op, al kan met name in het noorden de mist plaatselijk hardnekkig zijn.",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-12-06T22:14:37.534006"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1796615883,
         "time": "07-12-2026 04:58:03",
         "temp": 6.2,
@@ -502,5 +430,41 @@
       }
     ],
     "opgehaald_op": "2026-12-13T08:23:00.997354"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1797207482,
+        "time": "14-12-2026 01:18:02",
+        "temp": 8.7,
+        "gtemp": 6.3,
+        "samenv": "Motregen of motsneeuw",
+        "lv": 90,
+        "windr": "WZW",
+        "windrgr": 246.8,
+        "windms": 4.16,
+        "windbft": 3,
+        "windknp": 8.1,
+        "windkmh": 15,
+        "luchtd": 1019.03,
+        "ldmmhg": 764,
+        "dauwp": 7.2,
+        "zicht": 20600,
+        "gr": 0,
+        "verw": "Zacht, bewolkt en vooral overdag af en toe (mot)regen.",
+        "sup": "08:38",
+        "sunder": "16:29",
+        "image": "sneeuw",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-14T00:23:01.204985"
   }
 ]
