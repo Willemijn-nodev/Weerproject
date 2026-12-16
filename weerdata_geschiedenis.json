@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1796824682,
-        "time": "09-12-2026 14:58:02",
-        "temp": 10.7,
-        "gtemp": 8.2,
-        "samenv": "Zwaar bewolkt",
-        "lv": 92,
-        "windr": "NW",
-        "windrgr": 308.9,
-        "windms": 3.89,
-        "windbft": 3,
-        "windknp": 7.6,
-        "windkmh": 14,
-        "luchtd": 1018.13,
-        "ldmmhg": 764,
-        "dauwp": 9.4,
-        "zicht": 26000,
-        "gr": 85,
-        "verw": "Wisselvallig met af en toe regen.",
-        "sup": "08:33",
-        "sunder": "16:29",
-        "image": "bewolkt",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-12-09T14:00:51.229392"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1796878082,
         "time": "10-12-2026 05:48:02",
         "temp": 9.6,
@@ -394,5 +358,41 @@
       }
     ],
     "opgehaald_op": "2026-12-16T05:26:15.927799"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1797438482,
+        "time": "16-12-2026 17:28:02",
+        "temp": 10.1,
+        "gtemp": 7.6,
+        "samenv": "Zwaar bewolkt",
+        "lv": 77,
+        "windr": "ZZW",
+        "windrgr": 190.1,
+        "windms": 4.35,
+        "windbft": 3,
+        "windknp": 8.5,
+        "windkmh": 15.7,
+        "luchtd": 1015.33,
+        "ldmmhg": 762,
+        "dauwp": 6.2,
+        "zicht": 46800,
+        "gr": 0,
+        "verw": "Zacht en meest droog.",
+        "sup": "08:40",
+        "sunder": "16:29",
+        "image": "wolkennacht",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-16T16:33:41.013866"
   }
 ]
