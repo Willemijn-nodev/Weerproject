@@ -898,5 +898,41 @@
       }
     ],
     "opgehaald_op": "2026-12-20T18:08:08.241714"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1797803882,
+        "time": "20-12-2026 22:58:02",
+        "temp": 3.6,
+        "gtemp": 3.6,
+        "samenv": "Mist",
+        "lv": 99,
+        "windr": "ONO",
+        "windrgr": 46,
+        "windms": 0.51,
+        "windbft": 1,
+        "windknp": 1,
+        "windkmh": 1.8,
+        "luchtd": 1001.23,
+        "ldmmhg": 751,
+        "dauwp": 3.1,
+        "zicht": 185,
+        "gr": 0,
+        "verw": "Plaatselijk motregen. Kans op mist. Verder bewolkt en een bui",
+        "sup": "08:42",
+        "sunder": "16:30",
+        "image": "nachtmist",
+        "alarm": 0,
+        "lkop": "Tot en met de ochtend plaatselijk dichte mist in het noordoosten.",
+        "ltekst": "Tot en met maandagochtend plaatselijk dichte mist in het noordoosten.",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-20T22:05:51.130849"
   }
 ]
