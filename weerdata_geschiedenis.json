@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1797207482,
-        "time": "14-12-2026 01:18:02",
-        "temp": 8.7,
-        "gtemp": 6.3,
-        "samenv": "Motregen of motsneeuw",
-        "lv": 90,
-        "windr": "WZW",
-        "windrgr": 246.8,
-        "windms": 4.16,
-        "windbft": 3,
-        "windknp": 8.1,
-        "windkmh": 15,
-        "luchtd": 1019.03,
-        "ldmmhg": 764,
-        "dauwp": 7.2,
-        "zicht": 20600,
-        "gr": 0,
-        "verw": "Zacht, bewolkt en vooral overdag af en toe (mot)regen.",
-        "sup": "08:38",
-        "sunder": "16:29",
-        "image": "sneeuw",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-12-14T00:23:01.204985"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1797260282,
         "time": "14-12-2026 15:58:02",
         "temp": 9.6,
@@ -934,5 +898,41 @@
       }
     ],
     "opgehaald_op": "2026-12-20T22:05:51.130849"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1797814681,
+        "time": "21-12-2026 01:58:01",
+        "temp": 5.3,
+        "gtemp": 5.3,
+        "samenv": "Licht bewolkt",
+        "lv": 99,
+        "windr": "ZO",
+        "windrgr": 130,
+        "windms": 0.45,
+        "windbft": 1,
+        "windknp": 0.9,
+        "windkmh": 1.6,
+        "luchtd": 1002.53,
+        "ldmmhg": 752,
+        "dauwp": 5.2,
+        "zicht": 5190,
+        "gr": 0,
+        "verw": "Vannacht toenemende kans op (dichte) mist. Overdag meestal grijs en een bui",
+        "sup": "08:43",
+        "sunder": "16:31",
+        "image": "wolkennacht",
+        "alarm": 0,
+        "lkop": "Tot en met de ochtend plaatselijk dichte mist in het noordoosten.",
+        "ltekst": "Tot en met maandagochtend plaatselijk dichte mist in het noordoosten.",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-21T01:01:24.158269"
   }
 ]
