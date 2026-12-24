@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1797463082,
-        "time": "17-12-2026 00:18:02",
-        "temp": 9.1,
-        "gtemp": 5.5,
-        "samenv": "Licht bewolkt",
-        "lv": 74,
-        "windr": "ZZO",
-        "windrgr": 184.2,
-        "windms": 7.77,
-        "windbft": 4,
-        "windknp": 15.1,
-        "windkmh": 28,
-        "luchtd": 1010.43,
-        "ldmmhg": 758,
-        "dauwp": 4.7,
-        "zicht": 46900,
-        "gr": 0,
-        "verw": "Zacht en vannacht en morgenochtend regen.",
-        "sup": "08:40",
-        "sunder": "16:29",
-        "image": "wolkennacht",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-12-16T23:23:24.879778"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1797479281,
         "time": "17-12-2026 04:48:01",
         "temp": 8.2,
@@ -1150,5 +1114,41 @@
       }
     ],
     "opgehaald_op": "2026-12-23T19:32:19.925183"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1798070282,
+        "time": "24-12-2026 00:58:02",
+        "temp": 11,
+        "gtemp": 7.7,
+        "samenv": "Zwaar bewolkt",
+        "lv": 84,
+        "windr": "WZW",
+        "windrgr": 246.9,
+        "windms": 5.17,
+        "windbft": 3,
+        "windknp": 10.1,
+        "windkmh": 18.6,
+        "luchtd": 1016.23,
+        "ldmmhg": 762,
+        "dauwp": 8.3,
+        "zicht": 10200,
+        "gr": 0,
+        "verw": "Zacht, grijs en soms (mot)regen.",
+        "sup": "08:44",
+        "sunder": "16:32",
+        "image": "wolkennacht",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-24T00:03:47.709295"
   }
 ]
