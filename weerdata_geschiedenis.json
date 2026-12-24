@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1797503882,
-        "time": "17-12-2026 11:38:02",
-        "temp": 8.1,
-        "gtemp": 7.4,
-        "samenv": "Zwaar bewolkt",
-        "lv": 96,
-        "windr": "ZW",
-        "windrgr": 218,
-        "windms": 1.58,
-        "windbft": 1,
-        "windknp": 3.1,
-        "windkmh": 5.7,
-        "luchtd": 1012.33,
-        "ldmmhg": 759,
-        "dauwp": 7.4,
-        "zicht": 36600,
-        "gr": 102,
-        "verw": "Vrij zacht en in de ochtend regen.",
-        "sup": "08:40",
-        "sunder": "16:29",
-        "image": "bewolkt",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-12-17T10:48:07.692852"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1797526682,
         "time": "17-12-2026 17:58:02",
         "temp": 6.5,
@@ -1150,5 +1114,41 @@
       }
     ],
     "opgehaald_op": "2026-12-24T04:04:26.729913"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1798110481,
+        "time": "24-12-2026 12:08:01",
+        "temp": 11.7,
+        "gtemp": 9.3,
+        "samenv": "Zwaar bewolkt",
+        "lv": 82,
+        "windr": "W",
+        "windrgr": 271.4,
+        "windms": 4.37,
+        "windbft": 3,
+        "windknp": 8.5,
+        "windkmh": 15.7,
+        "luchtd": 1019.23,
+        "ldmmhg": 764,
+        "dauwp": 8.9,
+        "zicht": 10900,
+        "gr": 110,
+        "verw": "Bewolkt en zacht met soms (mot)regen.",
+        "sup": "08:44",
+        "sunder": "16:32",
+        "image": "bewolkt",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-24T11:10:23.075195"
   }
 ]
