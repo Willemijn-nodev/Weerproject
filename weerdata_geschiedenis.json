@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1798135682,
-        "time": "24-12-2026 19:08:02",
-        "temp": 11,
-        "gtemp": 8.6,
-        "samenv": "Lichte regen",
-        "lv": 93,
-        "windr": "WZW",
-        "windrgr": 242.9,
-        "windms": 3.83,
-        "windbft": 3,
-        "windknp": 7.4,
-        "windkmh": 13.8,
-        "luchtd": 1019.13,
-        "ldmmhg": 764,
-        "dauwp": 10.1,
-        "zicht": 5910,
-        "gr": 0,
-        "verw": "Bewolkt en zacht met soms (mot)regen.",
-        "sup": "08:44",
-        "sunder": "16:32",
-        "image": "regen",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-12-24T18:09:06.665638"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1798151882,
         "time": "24-12-2026 23:38:02",
         "temp": 12.3,
@@ -1006,5 +970,41 @@
       }
     ],
     "opgehaald_op": "2026-12-31T15:59:51.983432"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1798753083,
+        "time": "31-12-2026 22:38:03",
+        "temp": 5.3,
+        "gtemp": 1.9,
+        "samenv": "Half bewolkt",
+        "lv": 80,
+        "windr": "WZW",
+        "windrgr": 238,
+        "windms": 4.51,
+        "windbft": 3,
+        "windknp": 8.8,
+        "windkmh": 16.2,
+        "luchtd": 994.528,
+        "ldmmhg": 746,
+        "dauwp": 2.4,
+        "zicht": 25100,
+        "gr": 0,
+        "verw": "Buien, soms met onweer en veel wind. Nieuwjaarsdag regen en natte sneeuw",
+        "sup": "08:45",
+        "sunder": "16:38",
+        "image": "wolkennacht",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2026-12-31T21:40:16.723114"
   }
 ]
