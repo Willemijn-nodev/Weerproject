@@ -3,42 +3,6 @@
     "liveweer": [
       {
         "plaats": "De Bilt",
-        "timestamp": 1798151882,
-        "time": "24-12-2026 23:38:02",
-        "temp": 12.3,
-        "gtemp": 9.1,
-        "samenv": "Zwaar bewolkt",
-        "lv": 95,
-        "windr": "W",
-        "windrgr": 253.1,
-        "windms": 4.78,
-        "windbft": 3,
-        "windknp": 9.3,
-        "windkmh": 17.2,
-        "luchtd": 1019.93,
-        "ldmmhg": 765,
-        "dauwp": 11.5,
-        "zicht": 9640,
-        "gr": 0,
-        "verw": "Bewolkt en zacht met (mot)regen.",
-        "sup": "08:44",
-        "sunder": "16:32",
-        "image": "wolkennacht",
-        "alarm": 0,
-        "lkop": "Er zijn geen waarschuwingen",
-        "ltekst": "-",
-        "wrschklr": "groen",
-        "wrsch_g": "-",
-        "wrsch_gts": 0,
-        "wrsch_gc": "-"
-      }
-    ],
-    "opgehaald_op": "2026-12-24T22:40:13.400218"
-  },
-  {
-    "liveweer": [
-      {
-        "plaats": "De Bilt",
         "timestamp": 1798166882,
         "time": "25-12-2026 03:48:02",
         "temp": 12.1,
@@ -1006,5 +970,41 @@
       }
     ],
     "opgehaald_op": "2026-12-31T21:40:16.723114"
+  },
+  {
+    "liveweer": [
+      {
+        "plaats": "De Bilt",
+        "timestamp": 1798769882,
+        "time": "01-01-2027 03:18:02",
+        "temp": 5.2,
+        "gtemp": 1,
+        "samenv": "Zwaar bewolkt",
+        "lv": 84,
+        "windr": "WZW",
+        "windrgr": 229.6,
+        "windms": 3.73,
+        "windbft": 3,
+        "windknp": 7.3,
+        "windkmh": 13.4,
+        "luchtd": 996.128,
+        "ldmmhg": 747,
+        "dauwp": 2.5,
+        "zicht": 18500,
+        "gr": 0,
+        "verw": "Rond de jaarwisseling buien. Nieuwjaarsdag regen en natte sneeuw",
+        "sup": "08:45",
+        "sunder": "16:39",
+        "image": "wolkennacht",
+        "alarm": 0,
+        "lkop": "Er zijn geen waarschuwingen",
+        "ltekst": "-",
+        "wrschklr": "groen",
+        "wrsch_g": "-",
+        "wrsch_gts": 0,
+        "wrsch_gc": "-"
+      }
+    ],
+    "opgehaald_op": "2027-01-01T02:19:07.531055"
   }
 ]
